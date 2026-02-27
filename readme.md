@@ -2,6 +2,10 @@
 
 This project implements an **Allowance Vault** on Solana using **Anchor** plus a minimal **React frontend**.
 
+### Tests
+
+[tests](tests.png)
+
 ### High-level design
 
 - **Vault PDA**: one per owner, holds SOL.
