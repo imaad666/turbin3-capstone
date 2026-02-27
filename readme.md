@@ -4,7 +4,7 @@ This project implements an **Allowance Vault** on Solana using **Anchor** plus a
 
 ### Tests
 
-[tests](tests.png)
+![tests](tests.png)
 
 ### High-level design
 
