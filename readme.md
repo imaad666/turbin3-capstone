@@ -39,6 +39,8 @@ This project implements an **Allowance Vault** on Solana using **Anchor** plus a
 
 ### Devnet deployment
 
+![deployment](deployed.png)
+
 The vault is deployed on **Solana Devnet**.
 
 | | |
