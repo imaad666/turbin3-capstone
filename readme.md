@@ -37,3 +37,16 @@ This project implements an **Allowance Vault** on Solana using **Anchor** plus a
   - Checks vault has enough lamports.  
   - Transfers from vault PDA to `spender` and updates `spent`.
 
+### Devnet deployment
+
+The vault is deployed on **Solana Devnet**.
+
+| | |
+|---|---|
+| **Program ID** | `6sVWgiCBqCWHZToY5w8Uam5adpM732Ntp1XUARpY61eV` |
+| **Deploy tx** | `3UZQKGSen1vLBa4cvmsTbym6PiAiD21VJ8bDzUV8ricBvsNHSdY8vCxUsvJHFpamYvsfZ9up9qzz79fg6k2rhXf4` |
+
+- **Solscan (Devnet):** [Program](https://solscan.io/account/6sVWgiCBqCWHZToY5w8Uam5adpM732Ntp1XUARpY61eV?cluster=devnet) · [Deploy tx](https://solscan.io/tx/3UZQKGSen1vLBa4cvmsTbym6PiAiD21VJ8bDzUV8ricBvsNHSdY8vCxUsvJHFpamYvsfZ9up9qzz79fg6k2rhXf4?cluster=devnet)
+
+To use the frontend on devnet, switch your wallet to Devnet and run `yarn dev` from `ntrs-valut/app/`.
+
